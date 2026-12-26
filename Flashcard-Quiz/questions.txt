@@ -1,0 +1,4 @@
+
+What is the capital of Cyprus?,Nicosia
+What is the capital of Lebanon?,Beirut
+What is the capital of Pakistan?,Islamabad
